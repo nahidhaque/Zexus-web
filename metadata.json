@@ -1,0 +1,10 @@
+{
+  "name": "Zexus",
+  "description": "Zexus: Premium futuristic interactive web studio showcasing high-performance sandbox applications, games development, learning academy, and visual layouts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
